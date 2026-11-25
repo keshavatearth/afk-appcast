@@ -4,6 +4,26 @@
     <title>AFK</title>
     <description>On-device dictation for macOS.</description>
     <item>
+      <title>AFK 0.5.3</title>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>Dictations can end without a period</h3>
+        <p>Someone who uses AFK wrote in to ask for this.</p>
+        <ul>
+          <li>A new <strong>End with a period</strong> switch, in Instructions and in Settings → Dictation. Turn it off and AFK drops the period at the end of each dictation. Periods between sentences, question marks and exclamation marks stay.</li>
+        </ul>
+        <p>Keshav</p>
+      ]]></description>
+      <pubDate>Wed, 25 Nov 2026 09:32:58 +0000</pubDate>
+      <enclosure
+        url="https://github.com/keshavatearth/afk-appcast/releases/download/v0.5.3/AFK-0.5.3.dmg"
+        sparkle:edSignature="B0RigrJgA7xH5eYXQpTvrw4q7KWdxQvZ+YZLXAenSmJisqlHph3X4lASediB00k1aYcJLWWLTUED2YSbmhFjBg=="
+        length="5611877"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>AFK 0.5.2</title>
       <sparkle:version>14</sparkle:version>
       <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
