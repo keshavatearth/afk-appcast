@@ -4,6 +4,24 @@
     <title>AFK</title>
     <description>On-device dictation for macOS.</description>
     <item>
+      <title>AFK 0.5.4</title>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Start sentences in lowercase</h3>
+<p>Open <strong>Settings → Dictation → Sentence starts</strong> and choose <strong>Lowercase</strong>. Now “Hello there. How are you?” comes out as “hello there. how are you?” You can also change this in Instructions.</p>
+<p>AFK keeps acronyms such as NASA and spellings in your Dictionary. To keep a name capitalized at the start of a sentence, add it to the Dictionary, for example <em>Ada → Ada</em>.</p>
+<p>If you previously turned off <em>Capitalize sentences</em>, your setting carries over as <strong>Keep original</strong>. Choose <strong>Lowercase</strong> to get lowercase starts.</p>
+      ]]></description>
+      <pubDate>Fri, 11 Dec 2026 14:34:36 +0000</pubDate>
+      <enclosure
+        url="https://github.com/keshavatearth/afk-appcast/releases/download/v0.5.4/AFK-0.5.4.dmg"
+        sparkle:edSignature="GcHqUcoYuEmVX5xGfxNxnqzqRXCmxaAwbL+xJ0LQihdDv4somjNJCtpAJEwJKQQLLLkzGBqpdWjdYqtH4ViVAw=="
+        length="5619258"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>AFK 0.5.3</title>
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
