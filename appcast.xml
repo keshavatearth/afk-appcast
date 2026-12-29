@@ -4,6 +4,27 @@
     <title>AFK</title>
     <description>On-device dictation for macOS.</description>
     <item>
+      <title>AFK 0.6.0</title>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p><strong>Accurate</strong> is now the default. It takes a little longer and gets more words right. If you prefer the old model, choose <strong>Fast</strong> in Settings → Speech recognition.</p>
+<p>The new model is a one-time download of about 500 MB. Your audio stays on your Mac.</p>
+<ul>
+  <li>AFK now accounts for Bluetooth delay so it’s less likely to cut off your last word.</li>
+  <li>In Notes, choose <strong>Fix a word…</strong> to correct a spelling and save it to your Dictionary.</li>
+  <li>Transcribe a whole folder from the command line. AFK skips files you’ve already transcribed.</li>
+</ul>
+      ]]></description>
+      <pubDate>Tue, 29 Dec 2026 13:39:48 -0000</pubDate>
+      <enclosure
+        url="https://github.com/keshavatearth/afk-appcast/releases/download/v0.6.0/AFK-0.6.0.dmg"
+        sparkle:edSignature="rHZyXJDc5h9muPKerX+e/gLEyVWwoSebeG1dS/tjswATz03VNskIpO7GdeEwkHew7hqhNwg0sqNmSR/41eEACQ=="
+        length="5438456"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>AFK 0.5.4</title>
       <sparkle:version>16</sparkle:version>
       <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
